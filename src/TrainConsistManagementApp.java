@@ -1,5 +1,6 @@
 import java.util.ArrayList;
-import java.util.List;
+import java.util.HashSet;
+import java.util.*;
 
 public class TrainConsistManagementApp {
     public static void main(String[] args) {
@@ -39,6 +40,21 @@ public class TrainConsistManagementApp {
 
         System.out.println();
 
+        System.out.println("============================");
+        System.out.println("UC3 - Track Unique Bogie IDs");
+        System.out.println("=============================");
+
+        Set<String> Bogie = new HashSet<>();
+
+        Bogie.add("BG101");
+        Bogie.add("BG102");
+        Bogie.add("BG103");
+        Bogie.add("BG104");
+        Bogie.add("BG101");
+        Bogie.add("BG102");
+
+        System.out.println("Bogie IDs After insertion: ");
+        System.out.println(Bogie);
 
     }
     
