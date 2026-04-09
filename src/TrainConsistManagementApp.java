@@ -1,5 +1,3 @@
-import java.util.ArrayList;
-import java.util.HashSet;
 import java.util.*;
 
 public class TrainConsistManagementApp {
@@ -55,6 +53,28 @@ public class TrainConsistManagementApp {
 
         System.out.println("Bogie IDs After insertion: ");
         System.out.println(Bogie);
+
+        System.out.println("====================================");
+        System.out.println("UC4 - Maintain Ordered Bogie Consist");
+        System.out.println("=====================================");
+
+        List<String> trainConsists = new LinkedList<>();
+        trainConsists.add("Engine");
+        trainConsists.add("Sleeper");
+        trainConsists.add("AC");
+        trainConsists.add("Cargo");
+        trainConsists.add("Guard");
+
+        System.out.println("After Inserting Pantry Car at position 2: ");
+        trainConsists.add(2,"Pantry Car");
+
+        System.out.println("After Removing First and Last Bogie");
+        trainConsists.removeFirst();
+        trainConsists.removeLast();
+
+        System.out.println(trainConsists);
+
+        System.out.println("");
 
     }
     
